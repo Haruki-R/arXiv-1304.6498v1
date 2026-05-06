@@ -1,0 +1,99 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+
+\bibitem{ACHH93}
+Alur, R., Courcoubetis, C., Henzinger, T., Ho, P.: Hybrid automata: An
+  algorithmic approach to the specification and analysis of hybrid systems. In:
+  Hybrid Systems, LNCS, vol. 736, pp. 209--229. Springer-Verlag (1993)
+
+\bibitem{alur1996automatic}
+Alur, R., Henzinger, T., Ho, P.: Automatic symbolic verification of embedded
+  systems. IEEE Transactions on Software Engineering  22(3),  181--201 (1996)
+
+\bibitem{america1986operational}
+America, P., de~Bakker, J., Kok, J., Rutten, J.: Operational semantics of a
+  parallel object-oriented language. In: Proceedings of POPL'86. pp. 194--208.
+  ACM (1986)
+
+\bibitem{apt2011verification}
+Apt, K., De~Boer, F., Olderog, E., de~Gouw, S.: Verification of object-oriented
+  programs: a transformational approach. Journal of Computer and System
+  Sciences  (2011)
+
+\bibitem{asarin2002d}
+Asarin, E., Dang, T., Maler, O.: The d/dt tool for verification of hybrid
+  systems. In: Proceedings of CAV'02, LNCS, vol. 2404, pp. 365--370.
+  Springer-Verlag (2002)
+
+\bibitem{cuijpers2005hybrid}
+Cuijpers, P.J.L., Reniers, M.A.: Hybrid process algebra. The Journal of Logic
+  and Algebraic Programming  62(2),  191--245 (2005)
+
+\bibitem{dorf2011modern}
+Dorf, R.C., Bishop, R.H.: Modern Control Systems. Prentice Hall (2011)
+
+\bibitem{fowler2010domain}
+Fowler, M.: Domain-specific languages. Addison-Wesley Professional (2010)
+
+\bibitem{Frehse08}
+Frehse, G.: Phaver: algorithmic verification of hybrid systems past hytech.
+  International Journal on Software Tools for Technology Transfer  10(3),
+  263--279 (2008)
+
+\bibitem{FrehseGDCRLRGDM11}
+Frehse, G., Guernic, C.L., Donz{\'e}, A., Cotton, S., Ray, R., Lebeltel, O.,
+  Ripado, R., Girard, A., Dang, T., Maler, O.: {SpaceEx: Scalable verification
+  of hybrid systems}. In: Proceedings of CAV'11. LNCS, vol. 6806, pp. 379--395.
+  Springer-Verlag (2011)
+
+\bibitem{fritzson1998modelica}
+Fritzson, P., Engelson, V.: Modelica -- a unified object-oriented language for
+  system modeling and simulation. In: Proceedings of ECOOP'98, LNCS, vol. 1445,
+  pp. 67--90. Springer-Verlag (1998)
+
+\bibitem{designpatterns1993}
+Gamma, E., Helm, R., Johnson, R.E., Vlissides, J.M.: Design patterns:
+  Abstraction and reuse of object-oriented design. In: Proceedings of ECOOP'93.
+  LNCS, vol. 707, pp. 406--431. Springer-Verlag (1993)
+
+\bibitem{jifeng1994hybrid}
+He, J.: From csp to hybrid systems, a classical mind: essays in honour of car
+  hoare (1994)
+
+\bibitem{jifeng2006rcos}
+He, J., Li, X., Liu, Z.: rcos: A refinement calculus of object systems.
+  Theoretical Computer Science  365(1),  109--142 (2006)
+
+\bibitem{henzinger1997hytech}
+Henzinger, T., Ho, P., Wong-Toi, H.: Hytech: A model checker for hybrid
+  systems. International Journal on Software Tools for Technology Transfer
+  1(1),  110--122 (1997)
+
+\bibitem{PlatzerBook}
+Platzer, A.: Logical Analysis of Hybrid Systems - Proving Theorems for Complex
+  Dynamics. Springer (2010)
+
+\bibitem{platzer2008keymaera}
+Platzer, A., Quesel, J.D.: Keymaera: A hybrid theorem prover for hybrid systems
+  (system description). In: Automated Reasoning, pp. 171--178. Springer-Verlag
+  (2008)
+
+\bibitem{plotkin1981structural}
+Plotkin, G.D.: A structural approach to operational semantics. Tech. Rep. DAIMI
+  FN-19, Department of Computer Science, Aarhus university (September 1981)
+
+\bibitem{Plotkin04a}
+Plotkin, G.D.: A structural approach to operational semantics. The Journal of
+  Logic and Algebraic Programming  60-61,  17--139 (2004)
+
+\bibitem{DSL2013}
+Voelter, M., Benz, S., Dietrich, C., Engelmann, B., Helander, M., Kats, L.C.L.,
+  Visser, E., Wachsmuth, G.: DSL Engineering - Designing, Implementing and
+  Using Domain-Specific Languages. dslbook.org (2013)
+
+\bibitem{ChaoChen96}
+Zhou, C., Wang, J., Ravn., A.P.: A formal description of hybrid systems. In:
+  Hybrid Systems III, LNCS, vol. 1066, pp. 511--530. Springer-Verlag (1996)
+
+\end{thebibliography}
